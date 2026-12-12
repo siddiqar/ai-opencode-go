@@ -1,0 +1,61 @@
+{
+    "$schema": "https://getcomposer.org/schema.json",
+    "name": "siddiqar/ai-opencode-go",
+    "description": "Laravel AI adapter for the OpenCode Go inference provider",
+    "keywords": [
+        "siddiqar",
+        "laravel",
+        "ai",
+        "opencode",
+        "provider"
+    ],
+    "license": "MIT",
+    "type": "library",
+    "authors": [
+        {
+            "name": "siddiqar",
+            "email": "diqy93@gmail.com"
+        }
+    ],
+    "require": {
+        "php": "^8.4",
+        "laravel/ai": "^1.5"
+    },
+    "require-dev": {
+        "larastan/larastan": "^3.9",
+        "laravel/pint": "^1.27",
+        "orchestra/testbench": "^10.0|^11.0",
+        "pestphp/pest": "^5.0",
+        "pestphp/pest-plugin-laravel": "^5.0"
+    },
+    "autoload": {
+        "psr-4": {
+            "Siddiqar\\AiOpencodeGo\\": "src/"
+        }
+    },
+    "autoload-dev": {
+        "psr-4": {
+            "Siddiqar\\AiOpencodeGo\\Tests\\": "tests/"
+        }
+    },
+    "extra": {
+        "laravel": {
+            "providers": [
+                "Siddiqar\\AiOpencodeGo\\AiOpencodeGoServiceProvider"
+            ]
+        }
+    },
+    "scripts": {
+        "analyse": "phpstan analyse",
+        "format": "pint",
+        "test": "pest"
+    },
+    "config": {
+        "sort-packages": true,
+        "allow-plugins": {
+            "pestphp/pest-plugin": true
+        }
+    },
+    "minimum-stability": "stable",
+    "prefer-stable": true
+}
