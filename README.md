@@ -9,19 +9,6 @@ Laravel AI adapter for the OpenCode Go inference provider
 
 ## Installation
 
-This package is published as a private GitHub repository. Register it as a VCS repository, then require it:
-
-```json
-{
-    "repositories": [
-        {
-            "type": "vcs",
-            "url": "git@github.com:siddiqar/ai-opencode-go.git"
-        }
-    ]
-}
-```
-
 ```bash
 composer require siddiqar/ai-opencode-go
 ```
